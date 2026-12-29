@@ -1,44 +1,53 @@
-<h1 align="center">Aarshdeep Singh Chadha</h1>
-<p align="center"><b>Senior Full-Stack Software Engineer</b> · I build the systems behind the screen</p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-small-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/hero-small-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" width="100%" alt="Aarshdeep Singh Chadha, Senior Full-Stack Software Engineer. I build the systems behind the screen.">
+</picture>
 
-```http
-GET /aarshdeep-singh-chadha HTTP/1.1
+I build the systems **behind the screen** (APIs, Clean Architecture, data and AWS cloud) and the interfaces in front of them. Six years in, across teams in the US, Canada, South Africa, Russia and the UK.
 
-HTTP/1.1 200 OK
-x-role:        Senior Full-Stack Software Engineer
-x-experience:  6+ years
-x-base:        Ahmedabad, India
-x-teams:       US · Canada · South Africa · Russia · UK
-x-status:      available
-connection:    keep-alive
-```
+Senior Executive Engineer at **Pacific Group of Companies**, leading a team of 6+ across AI/ML and enterprise web applications. Before that, four and a half years at **IndiaNIC** shipping Clean Architecture systems on .NET Core, Angular, AWS Lambda and Docker.
 
-I build the systems **behind the screen** — APIs, Clean Architecture, data and AWS cloud — and the interfaces in front of them.
+**[Portfolio](https://aarsh.arcinstinct.com/)** · **[Résumé](https://aarsh.arcinstinct.com/Aarshdeep-Singh-Chadha-Resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/aarshdeep-chadha-42051a222/)** · **[ascnyc29@gmail.com](mailto:ascnyc29@gmail.com)**
 
-Currently Senior Executive Engineer at **Pacific Group of Companies**, leading a team of 6+ across AI/ML and enterprise web applications. Before that, four and a half years at **IndiaNIC** shipping Clean Architecture systems on .NET Core, Angular, AWS Lambda and Docker.
+## Things I built, all live
 
-**[Portfolio](https://aarshdeepchadha.vercel.app/)** · **[Résumé](https://drive.google.com/file/d/1Ha_Hq5GyWzUtbC8ColuySmdMjBnykTdv/view?usp=sharing)** · **[LinkedIn](https://www.linkedin.com/in/aarshdeep-chadha-42051a222/)** · **[ascnyc29@gmail.com](mailto:ascnyc29@gmail.com)**
+These ship under **[ARC Instinct](https://arcinstinct.com/)**, my own studio. Free to use, click any of them.
 
-## Shipped
+<p align="center">
+<a href="https://breakpoint.arcinstinct.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/breakpoint-dark.svg"><img src="./assets/breakpoint-light.svg" width="49%" alt="Breakpoint: load a system until it breaks"></picture></a>
+<a href="https://hue.arcinstinct.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hue-dark.svg"><img src="./assets/hue-light.svg" width="49%" alt="Hue: generative wallpaper studio, exports up to 5K"></picture></a>
+<a href="https://toolbox.arcinstinct.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/toolbox-dark.svg"><img src="./assets/toolbox-light.svg" width="49%" alt="Toolbox: photo and PDF tools, nothing uploaded"></picture></a>
+<a href="https://margin.arcinstinct.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/margin-dark.svg"><img src="./assets/margin-light.svg" width="49%" alt="Margin: offline notes, saved as plain Markdown"></picture></a>
+<a href="https://walls.arcinstinct.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/walls-dark.svg"><img src="./assets/walls-light.svg" width="49%" alt="Walls: free wallpapers for phone and laptop"></picture></a>
+<a href="https://rentbook.arcinstinct.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/rentbook-dark.svg"><img src="./assets/rentbook-light.svg" width="49%" alt="Rentbook: rent and tenant demo app with sample data"></picture></a>
+</p>
+
+Also from ARC: **[ARC Studio Theme](https://marketplace.visualstudio.com/items?itemName=arc-studio.arc-studio-theme)** for VS Code ([source](https://github.com/aarshdeepsinghchadha/arc-vscode-theme)).
+
+## Shipped for clients
 
 Most of my work lives in client repositories, so here is what it did rather than where it is.
 
-- **AI Rent Reminder** — SMS rent reminders across time zones. AWS Lambda for data sync and cron-driven schedulers, SNS, Kafka, Redis, PostgreSQL, Angular 17.
-- **ITR** — income tax management for Japanese residents in the US and Japan. .NET 8, Azure Functions, Dapper, DocuSign; 99%+ availability under production pressure.
-- **HappySnappyLite** — rebuilt a legacy codebase into Onion Architecture with CQRS/MediatR; page load down ~30%.
-- **AppleCinema** — ticketing and theater ERP at 1,000+ transactions a day; fixed POS payment failures, checkout success up ~25%.
-- **Three production ML systems** — a productivity forecaster (SARIMAX + Prophet + LSTM), a natural-language-to-SQL generator (fine-tuned T5) and a multilingual RAG chatbot (LLaMA 3.3 + LlamaIndex + ChromaDB).
-- **Delivery** — CI/CD on GitLab and Docker that cut average deployment time ~40%; systems serving 50k+ requests a day.
+- **AI Rent Reminder**: SMS rent reminders across time zones. AWS Lambda for data sync and cron-driven schedulers, SNS, Kafka, Redis, PostgreSQL, Angular 17.
+- **ITR**: income tax management for Japanese residents in the US and Japan. .NET 8, Azure Functions, Dapper, DocuSign; 99%+ availability under production pressure.
+- **HappySnappyLite**: rebuilt a legacy codebase into Onion Architecture with CQRS/MediatR; page load down ~30%.
+- **AppleCinema**: ticketing and theater ERP at 1,000+ transactions a day; fixed POS payment failures, checkout success up ~25%.
+- **Three production ML systems**: a productivity forecaster (SARIMAX + Prophet + LSTM), a natural-language-to-SQL generator (fine-tuned T5) and a multilingual RAG chatbot (LLaMA 3.3 + LlamaIndex + ChromaDB).
+- **Delivery**: CI/CD on GitLab and Docker that cut average deployment time ~40%; systems serving 50k+ requests a day.
 
-All 16 systems, each traced through the stack, are on the [portfolio](https://aarshdeepchadha.vercel.app/#work).
+## One request, seven layers
 
-## On my own time
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/stack-small-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/stack-small-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img src="./assets/stack-light.svg" width="100%" alt="One request moving through seven layers: client, edge, services, messaging, data, intelligence, platform.">
+</picture>
 
-- **[Ryveo](https://ryveo.vercel.app/)** — a generative wallpaper studio. Pick an engine, tune six shared controls, export at your device's exact resolution. React, Tailwind, Canvas 2D.
-- **[PingRoom](https://pingroom.netlify.app/)** — a chat application on WebSockets.
-- **A portfolio rebuilt as a brick world** — my career as one connected build in React and Three.js. On the bench.
-
-## The stack, layer by layer
+<details>
+<summary>The full stack, as text</summary>
 
 | | Layer | Parts |
 | --- | --- | --- |
@@ -52,6 +61,8 @@ All 16 systems, each traced through the stack, are on the [portfolio](https://aa
 
 Also in the kit: Entity Framework, ASP.NET Core Identity, Minimal APIs, LINQ, NUnit.
 
+</details>
+
 ## Writing
 
 - [From www.google.com to 172.217.5.253: The Magic of DNS](https://aarshdeepchadha.vercel.app/devlog/magic-of-dns)
@@ -62,13 +73,10 @@ Also in the kit: Entity Framework, ASP.NET Core Identity, Minimal APIs, LINQ, NU
 More on [Medium](https://medium.com/@aarshdeepdev) and [Dev.to](https://dev.to/aarshdeepdev), and shorter thoughts on [X](https://x.com/aarshdeepdev).
 
 <details>
-<summary>Earlier portfolios</summary>
+<summary>How this page moves</summary>
 
-- [Midnight Ascension](https://midnightasc-dev.netlify.app/)
-- [The first one](https://aarshdeepsinghchadha.netlify.app/) — React and Tailwind CSS
+Every picture here is an SVG drawn with contribution-style squares and animated with plain CSS. No GIFs, no JavaScript, no third-party widgets. `python3 tools/build.py` draws them all again (`pip install uharfbuzz`). They stay still if your system asks for reduced motion.
+
+The gallop is traced from [Lennart Rikk's rotoscoped horse](https://commons.wikimedia.org/wiki/File:Horse_gif.gif) (public domain). Type is [Archivo](https://github.com/Omnibus-Type/Archivo) (OFL).
 
 </details>
-
----
-
-<p align="center"><sub>It is fun to code and play with a bunch of 0's and 1's.</sub></p>
